@@ -71,4 +71,4 @@ If you advise B2B teams as a RevOps consultant, CRM integrator (HubSpot / Pipedr
 
 - **Storefront:** [prompterrapacks.com](https://prompterrapacks.com)
 - **Free Browser Tools:** [tools.prompterrapacks.com](https://tools.prompterrapacks.com)
-- **Support & Partnerships:** `prompterrapacks@gmail.com`
+- **Support & Partnerships:** `prompterrapacks@gmail.com` 
